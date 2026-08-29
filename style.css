@@ -527,9 +527,12 @@ button {
 .photos-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  gap: 16px;
   width: 100%;
   margin-bottom: 24px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .photo-item {
@@ -623,14 +626,18 @@ button {
   border: none;
   background: transparent;
   color: var(--text);
-  font-size: clamp(0.95rem, 3.7vw, 1.2rem);
+  font-size: clamp(1rem, 4vw, 1.4rem);
   letter-spacing: 0.04em;
   font-weight: 600;
   font-style: italic;
-  padding: 0.6rem 1.2rem;
+  padding: 0.8rem 1.5rem;
   cursor: pointer;
   position: relative;
   transition: transform 0.3s ease, color 0.3s ease;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .close-collage-btn::after {
@@ -658,6 +665,19 @@ button {
 
 /* Responsive design for mobile phones (320px - 480px) */
 @media (max-width: 480px) {
+  .birthday-card {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%) translateY(-50%) scale(0.96);
+    max-width: min(90vw, 420px);
+    width: 100%;
+  }
+
+  .birthday-card.is-visible {
+    transform: translateX(-50%) translateY(-50%) scale(1);
+  }
+
   /* Otras pantallas */
   .destiny-message {
     font-size: clamp(1rem, 3.5vw, 1.3rem);
