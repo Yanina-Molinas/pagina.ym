@@ -658,66 +658,6 @@ button {
 
 /* Responsive design for mobile phones (320px - 480px) */
 @media (max-width: 480px) {
-  /* Pantalla de fotos */
-  .photo-collage-screen {
-    padding: 8px;
-    overflow-x: hidden;
-    overflow-y: auto;
-  }
-
-  .photo-collage-content {
-    width: 100%;
-    max-width: calc(100vw - 16px);
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
-  }
-
-  .collage-title {
-    margin: 4px 0 10px;
-    font-size: clamp(1.1rem, 5vw, 1.5rem);
-    word-wrap: break-word;
-    overflow-wrap: break-word;
-    color: var(--text);
-    font-weight: 600;
-    line-height: 1.1;
-    letter-spacing: 0.02em;
-    width: 100%;
-  }
-
-  .photos-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 6px;
-    margin-bottom: 8px;
-    width: 100%;
-    max-width: 100%;
-  }
-
-  .photo-item {
-    aspect-ratio: 1 / 1;
-    min-height: 95px;
-    max-height: 115px;
-    border-radius: 2px;
-    border: 1px solid rgba(81, 72, 63, 0.3);
-  }
-
-  .photo-label {
-    font-size: 0.65rem;
-    padding: 4px 2px;
-  }
-
-  .close-collage-btn {
-    font-size: clamp(0.75rem, 3vw, 0.9rem);
-    padding: 0.35rem 0.7rem;
-    margin-top: 4px;
-    min-height: 36px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
   /* Otras pantallas */
   .destiny-message {
     font-size: clamp(1rem, 3.5vw, 1.3rem);
@@ -793,29 +733,5 @@ button {
 
   .main-copy {
     width: 86%;
-  }
-
-  .photos-grid {
-    gap: 6px;
-  }
-
-  .photo-item {
-    min-height: 100px;
-    max-height: 120px;
-  }
-
-  .collage-title {
-    font-size: clamp(1rem, 5vw, 1.4rem);
-    margin: 4px 0 8px;
-  }
-
-  .photo-collage-screen {
-    padding: 8px;
-  }
-
-  .close-collage-btn {
-    font-size: clamp(0.75rem, 3vw, 0.85rem);
-    padding: 0.35rem 0.6rem;
-    min-height: 36px;
   }
 }
