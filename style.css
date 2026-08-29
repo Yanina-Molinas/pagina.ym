@@ -669,14 +669,23 @@ button {
     width: 100%;
     max-width: calc(100vw - 32px);
     padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
   }
 
   .collage-title {
     /* Título legible y completo sin truncarse */
-    margin: 8px 0 16px;
-    font-size: clamp(1.4rem, 5.5vw, 1.8rem);
+    margin: 12px 0 16px;
+    font-size: clamp(1.3rem, 6vw, 1.9rem);
     word-wrap: break-word;
     overflow-wrap: break-word;
+    color: var(--text);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    width: 100%;
   }
 
   .photos-grid {
