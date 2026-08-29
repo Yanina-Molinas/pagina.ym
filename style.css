@@ -665,6 +665,58 @@ button {
 
 /* Responsive design for mobile phones (320px - 480px) */
 @media (max-width: 480px) {
+  /* Pantalla de fotos - tercera pantalla */
+  .photo-collage-screen {
+    padding: 12px;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .photo-collage-content {
+    width: 100%;
+    max-width: calc(100vw - 24px);
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .collage-title {
+    margin: 8px 0 12px;
+    font-size: clamp(1.3rem, 6vw, 1.8rem);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    color: var(--text);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    width: 100%;
+    text-align: center;
+  }
+
+  .photos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 12px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .photo-item {
+    aspect-ratio: 1 / 1;
+    border-radius: 3px;
+    border: 1.5px solid rgba(81, 72, 63, 0.3);
+  }
+
+  .close-collage-btn {
+    font-size: clamp(0.95rem, 3.5vw, 1.1rem);
+    padding: 0.6rem 1rem;
+    margin-top: 8px;
+    min-height: 44px;
+  }
+
+  /* Segunda pantalla - tarjeta de cumpleaños */
   .birthday-card {
     position: fixed;
     left: 50%;
@@ -678,7 +730,7 @@ button {
     transform: translateX(-50%) translateY(-50%) scale(1);
   }
 
-  /* Otras pantallas */
+  /* Transición */
   .destiny-message {
     font-size: clamp(1rem, 3.5vw, 1.3rem);
     line-height: 1.25;
