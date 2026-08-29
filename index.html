@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jon & Yani</title>
+    <meta
+      name="description"
+      content="Tarjeta romántica inspirada en el hilo rojo del destino"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <article class="card" id="card">
+        <header class="date" aria-label="Fecha 01 02 2025">
+          <span class="date-part">01</span>
+          <span class="date-separator">/</span>
+          <span class="date-part">02</span>
+          <span class="date-separator">/</span>
+          <span class="date-part">2025</span>
+        </header>
+
+        <div class="polaroid" aria-label="Foto estilo Polaroid de Jon y Yani">
+          <div class="photo-frame">
+            <!-- COLOCAR AQUÍ LA FOTO DE LA PAREJA: assets/pareja.jpg -->
+            <img src="jon.jpg" alt="Jon y Yani" />
+          </div>
+          <h1 class="names" aria-label="Jon y Yani">
+            J.A <span class="ampersand">&</span> Y.E
+          </h1>
+        </div>
+
+        <p class="intro">
+          En una leyenda<br />
+          japonesa.
+        </p>
+
+        <div class="main-copy">
+          <p>
+            Dice que dos personas<br />
+            destinadas a encontrarse<br />
+            están unidas por un<br />
+            hilo rojo invisible.
+          </p>
+
+          <p class="midline">
+            Puede estirarse, enredarse o<br />
+            perderse entre los caminos<br />
+            de la vida...
+          </p>
+
+          <p class="closing-line">pero nunca se rompe.</p>
+        </div>
+
+        <div class="final-note">
+          <p>
+            Me alegra que mi hilo rojo<br />
+            me haya llevado hasta
+          </p>
+
+          <div class="signature" aria-label="Corazón y nombre Ti">
+            <span class="heart">♥</span>
+            <span class="name-ti">TI</span>
+          </div>
+        </div>
+
+        <div class="thread-art" aria-label="Ilustración de hilo rojo">
+          <svg viewBox="0 0 240 120" role="img" aria-label="Hilo rojo del destino">
+            <path class="thread-line" d="M18 76 C 66 18, 94 112, 134 62 S 194 22, 220 88" />
+            <circle class="node node-start" cx="18" cy="76" r="4" />
+            <circle class="node node-end" cx="220" cy="88" r="4" />
+          </svg>
+        </div>
+
+        <button class="reveal-btn" id="revealButton" type="button">Continúa..</button>
+      </article>
+
+      <div class="transition-screen" id="transitionScreen" aria-live="polite" aria-hidden="true">
+        <div class="transition-content">
+          <svg class="red-thread-draw" id="redThreadDraw" viewBox="0 0 420 170" role="img" aria-label="Hilo rojo animado">
+            <path
+              d="M28 110 C 90 36, 128 124, 175 90 S 260 30, 300 76 S 360 126, 392 46"
+            />
+          </svg>
+
+          <p class="destiny-message">
+            Cantar de los Cantares (8:6-7)<br />
+            "Grábame como un tatuaje en tu corazón,<br />
+            como un tatuaje sobre tu brazo.<br />
+            Porque fuerte como la muerte es el amor,<br />
+            y la pasión, tenaz como el infierno. <br />
+            Sus flechas son dardos de fuego, <br />
+            como llama divina. <br />
+            No apagarán el amor ni lo ahogarán océanos ni ríos.
+          </p>
+
+          <button class="heart-trigger" id="heartTrigger" type="button" aria-label="Abrir felicitación de cumpleaños">
+            <span class="heart-button-icon">♥→</span>
+          </button>
+        </div>
+      </div>
+
+      <article class="card birthday-card" id="birthdayCard" aria-hidden="true">
+        <div class="birthday-inner">
+          <header class="birthday-header">Feliz cumpleaños mi amor <span class="birthday-heart">❤️</span></header>
+
+          <div class="birthday-copy">
+            <p>
+              Deseo que este nuevo año de tu vida esté lleno de momentos hermosos, sueños cumplidos y muchas razones para sonreír.
+            </p>
+            <p>
+                Gracias por ser la persona increíble que eres y por llenar mi vida de amor y felicidad.
+            </p>
+            <p>
+              Que sigamos construyendo muchos recuerdos y que cumplamos todos nuestros sueños juntos. <br />
+              "SIEMPRE JUNTOS"
+            </p>
+          </div>
+
+          <p class="birthday-quote">
+            "De todos los caminos que podía tomar en la vida, qué bonito que uno de ellos me haya llevado hasta vos." <br />
+            Te amo mucho amor de mi vida♥ 
+          </p>
+
+          <button class="heart-trigger photo-trigger" id="photoTrigger" type="button" aria-label="Ver collage de fotos">
+            <span class="heart-button-icon">♥→</span>
+          </button>
+        </div>
+      </article>
+
+      <div class="photo-collage-screen" id="photoCollageScreen" aria-hidden="true">
+        <div class="photo-collage-content">
+          <h2 class="collage-title">Nuestros Momentos <span class="collage-heart">♥</span></h2>
+          
+          <div class="photos-grid">
+            <div class="photo-item photo-1">
+              <img src="ja.jpg" alt="Foto 1" />
+              <p class="photo-label">Foto 1</p>
+            </div>
+            <div class="photo-item photo-2">
+              <img src="jad.jpg" alt="Foto 2" />
+              <p class="photo-label">Foto 2</p>
+            </div>
+            <div class="photo-item photo-3">
+              <img src="jd.jpg" alt="Foto 3" />
+              <p class="photo-label">Foto 3</p>
+            </div>
+            <div class="photo-item photo-4">
+              <img src="jond.jpg" alt="Foto 4" />
+              <p class="photo-label">Foto 4</p>
+            </div>
+            <div class="photo-item photo-5">
+              <img src="jon.jpg" alt="Foto 5" />
+              <p class="photo-label">Foto 5</p>
+            </div>
+            <div class="photo-item photo-6">
+              <img src="jonn.jpg" alt="Foto 6" />
+              <p class="photo-label">Foto 6</p>
+            </div>
+            <div class="photo-item photo-7">
+              <img src="jyy.jpg" alt="Foto 7" />
+              <p class="photo-label">Foto 7</p>
+            </div>
+            <div class="photo-item photo-8">
+              <img src="yani.jpg" alt="Foto 8" />
+              <p class="photo-label">Foto 8</p>
+            </div>
+          </div>
+
+          <button class="close-collage-btn" id="closeCollageBtn" type="button" aria-label="Cerrar collage">Volver</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
