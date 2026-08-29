@@ -500,7 +500,7 @@ button {
 
 .photo-collage-content {
   width: 100%;
-  max-width: 600px;
+  max-width: 480px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -527,7 +527,7 @@ button {
 .photos-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  gap: 8px;
   width: 100%;
   margin-bottom: 24px;
 }
@@ -611,6 +611,7 @@ button {
   font-style: italic;
   opacity: 0;
   transition: opacity 0.3s ease;
+  display: none;
 }
 
 .photo-item:hover .photo-label {
@@ -691,7 +692,7 @@ button {
   .photos-grid {
     /* Grid optimizado para móviles: 2 columnas con gaps apropiados */
     grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
+    gap: 8px;
     margin-bottom: 16px;
     width: 100%;
     /* Asegurar que no haya overflow horizontal */
@@ -701,7 +702,7 @@ button {
   .photo-item {
     /* Mantener proporción cuadrada pero no demasiado pequeño */
     aspect-ratio: 1 / 1;
-    min-height: 140px;
+    min-height: 130px;
     border-radius: 3px;
     border: 1.5px solid rgba(81, 72, 63, 0.3);
     /* Mantener animación */
